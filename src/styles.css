@@ -1,0 +1,14 @@
+@import './legacy/legacy.css';
+.loaderr{position:fixed;left:14px;right:14px;top:14px;background:#502050;color:#F8F7F8;border-radius:14px;padding:10px 14px;z-index:30}
+#admbar{position:fixed;left:14px;right:14px;top:calc(8px + env(safe-area-inset-top,0px));z-index:9;background:#F0D050;color:#502050;border-radius:14px;padding:6px 10px;font-size:13px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+body.admin #app{padding-top:100px}
+/* 一般瀏覽者看不到編輯功能（真正的保護是：公開資料只能透過 GitHub 更新） */
+body:not(.admin) [onclick*="pg('item'"],
+body:not(.admin) [onclick*="mv("],
+body:not(.admin) [onclick*="delIt("],
+body:not(.admin) [onclick*="pg('copy'"],
+body:not(.admin) [onclick*="pg('fl'"],
+body:not(.admin) [onclick*="pg('ho'"],
+body:not(.admin) [onclick*="addSpot("],
+body:not(.admin) .row:has(> select[id^="ad_"]){display:none!important}
+body:not(.admin) input[onchange*=".city="]{pointer-events:none;border-color:transparent;background:transparent}

@@ -1,0 +1,680 @@
+{
+  "start": "2026-12-08",
+  "days": [
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xaec1npw",
+          "t": "11:30",
+          "e": "",
+          "name": "抵達曼谷機場",
+          "addr": "Suvarnabhumi Airport",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "惟華、以功預計 11:10 抵達",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "素萬那普機場（BKK）。航班 BR 211：台北 08:25 → 曼谷 11:30（當地時間）。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "x07na1rb",
+          "t": "",
+          "e": "",
+          "name": "前往 Ambassador Hotel 並 Check-in",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "x8zrecdy",
+          "t": "16:00",
+          "e": "",
+          "name": "Jurassic World: The Experience Bangkok",
+          "addr": "Jurassic World The Experience Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "侏羅紀世界主題體驗展，列於 Ticket2Attraction 的曼谷景點清單。地點與票務尚待確認。",
+          "hours": "",
+          "src": [
+            "Ticket2Attraction 曼谷景點 2026",
+            "https://www.ticket2attraction.com/blogs/bangkok-attractions/"
+          ],
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "x8dxz5x1",
+          "t": "20:00",
+          "e": "",
+          "name": "Asiatique 河濱碼頭夜市：與泰國弟兄見面",
+          "addr": "Asiatique The Riverfront Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "河濱夜市，可從 BTS Saphan Taksin 轉搭免費接駁船前往（營運時間請確認）。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "x2bav6hs",
+          "t": "12:00",
+          "e": "19:30",
+          "name": "與泰國家人共度的大會代表聚會",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "EG-9-AHB-1",
+          "tl": [
+            "12:00 自 Ambassador 出發",
+            "17:30 離開活動地點",
+            "19:30 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xlw546r4",
+          "t": "07:30",
+          "e": "16:45",
+          "name": "丹嫩沙朵：泰國最熱鬧的水上市場",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "DMS-10-MIX-1",
+          "tl": [
+            "07:30 自 Ambassador 出發",
+            "14:15 離開水上市場",
+            "16:45 返回 Ambassador"
+          ],
+          "intro": "泰國知名水上市場。依文件時間，14:15 離開後約 2.5 小時才回到飯店，來回車程較長。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xlyt0rg7",
+          "t": "07:15",
+          "e": "19:14",
+          "name": "國際大會——在微笑之國的亮點！",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "IC-11-AHB-01P",
+          "tl": [
+            "07:15 自 Ambassador 出發",
+            "19:14 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xfhurwxn",
+          "t": "07:15",
+          "e": "19:14",
+          "name": "國際大會——在微笑之國的亮點！",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "IC-12-AHB-01P",
+          "tl": [
+            "07:15 自 Ambassador 出發",
+            "19:14 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "x1c6dtgz",
+          "t": "07:15",
+          "e": "19:14",
+          "name": "國際大會——在微笑之國的亮點！",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "IC-13-AHB-01P",
+          "tl": [
+            "07:15 自 Ambassador 出發",
+            "19:14 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "x5xbmoik",
+          "t": "07:30",
+          "e": "15:15",
+          "name": "友誼交流",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "FS-14-AHB-K2P-3",
+          "tl": [
+            "07:30 自 Ambassador 出發",
+            "15:15 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "x5plzk0e",
+          "t": "07:30",
+          "e": "13:00",
+          "name": "泰國伯特利：小小分部，大大愛心",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "BET-15-AHB-3-B",
+          "tl": [
+            "07:30 自 Ambassador 出發",
+            "11:00 離開伯特利",
+            "13:00 返回 Ambassador"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "xdtt6jfc",
+          "t": "17:00",
+          "e": "",
+          "name": "朱拉隆功大學：Banthat Thong Night Market",
+          "addr": "Banthat Thong Night Market Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "朱拉隆功大學一帶的夜市，營業時間尚待確認。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xxf5ferw",
+          "t": "07:00",
+          "e": "",
+          "name": "Ambassador 退房、寄放行李",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "xye5wcsz",
+          "t": "07:30",
+          "e": "17:00",
+          "name": "曼谷 Safari World",
+          "addr": "Safari World Bangkok 99 Panya Indra Rd",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "訂單截圖的地址被截斷，請以憑證為準；表演時間以現場公告為準",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "Ambassador（171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110）",
+          "code": "",
+          "tl": [
+            "07:30 自 Ambassador 出發",
+            "17:00 離開 Safari World",
+            "19:00 返回 Ambassador"
+          ],
+          "intro": "1 日通票＋廂型車（4–9 人）包車接送，8 張 1 日通行證。",
+          "hours": "野生動物園 09:00–16:30；海洋公園 09:00–17:00",
+          "src": null,
+          "shows": [
+            [
+              "10:15",
+              "人猿 Orang Utan"
+            ],
+            [
+              "11:00",
+              "大象 Elephant"
+            ],
+            [
+              "11:45",
+              "諜探戰爭 Spy War"
+            ],
+            [
+              "13:45",
+              "海豚 Dolphin"
+            ],
+            [
+              "14:30",
+              "海獅 Sea Lion"
+            ],
+            [
+              "15:30",
+              "西部牛仔 Cowboy Stunt"
+            ],
+            [
+              "16:15",
+              "飛禽 Bird"
+            ]
+          ],
+          "hl": [
+            [
+              "餵長頸鹿 Giraffe Feeding",
+              "09:00–16:30"
+            ],
+            [
+              "袋鼠營 Camp Kangaroo",
+              "09:00–16:00"
+            ],
+            [
+              "乘小舟遊林 River Safari",
+              "10:30–16:30"
+            ],
+            [
+              "樹屋 Tree House Aviary & Kitchen",
+              "09:00–16:00"
+            ],
+            [
+              "露天攝影場 Open Air Studio",
+              "10:00–16:00"
+            ],
+            [
+              "新設施 Lion’s Den",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "x5ny5k0x",
+          "t": "19:00",
+          "e": "",
+          "name": "返回 Ambassador 取行李",
+          "addr": "Ambassador Hotel Bangkok 171 Sukhumvit Soi 11 Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "x0beu1zm",
+          "t": "19:00",
+          "e": "",
+          "name": "出發前往 The Royal River Hotel",
+          "addr": "The Royal River Hotel Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "文件寫「The River Hotel」，訂單為 The Royal River Hotel",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xexs3jes",
+          "t": "10:00",
+          "e": "",
+          "name": "泰服體驗",
+          "addr": "",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "行程文件只列出時間，店家與地點尚待確認。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "xs7on6i2",
+          "t": "14:00",
+          "e": "",
+          "name": "ICONSIAM（搭船前往）",
+          "addr": "ICONSIAM Bangkok",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "河畔購物中心，行程安排搭船前往。",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    },
+    {
+      "city": "曼谷",
+      "items": [
+        {
+          "id": "xnapqz9h",
+          "t": "10:00",
+          "e": "",
+          "name": "最後採買",
+          "addr": "",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "The Royal River Hotel 退房時間 11:00（依訂單）",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "xstsopbw",
+          "t": "13:00",
+          "e": "",
+          "name": "出發前往機場",
+          "addr": "Suvarnabhumi Airport",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        },
+        {
+          "id": "x7ynwadx",
+          "t": "17:15",
+          "e": "21:50",
+          "name": "BR 68 起飛，抵達台灣",
+          "addr": "Suvarnabhumi Airport",
+          "mode": "",
+          "mins": "",
+          "cost": "",
+          "note": "",
+          "done": false,
+          "murl": "",
+          "ll": null,
+          "pu": "",
+          "code": "",
+          "tl": [
+            "17:15 曼谷 BKK 起飛",
+            "21:50 抵達台北 TPE（台北時間）"
+          ],
+          "intro": "",
+          "hours": "",
+          "src": null,
+          "shows": null,
+          "hl": null
+        }
+      ]
+    }
+  ],
+  "ho": [
+    {
+      "id": "h1",
+      "n": "Ambassador Hotel Bangkok",
+      "ci": "2026-12-08",
+      "co": "2026-12-16",
+      "cit": "",
+      "ad": "171 Sukhumvit Soi 11, Sukhumvit Road, Klongtoey Nue, Wattana, Bangkok 10110",
+      "tel": "+66 2 254 0444",
+      "bk": "",
+      "pf": "",
+      "pr": "",
+      "rm": "4 間雙人房",
+      "web": ""
+    },
+    {
+      "id": "h2",
+      "n": "The Royal River Hotel",
+      "ci": "2026-12-16",
+      "co": "2026-12-18",
+      "cit": "15:00",
+      "ad": "",
+      "tel": "",
+      "bk": "",
+      "pf": "",
+      "pr": "",
+      "rm": "2 間四人房＋1 間雙人房",
+      "web": ""
+    }
+  ],
+  "fl": [
+    {
+      "k": "去程",
+      "air": "長榮航空",
+      "no": "BR 211",
+      "from": "TPE 台北桃園國際機場",
+      "to": "BKK 曼谷素萬那普機場",
+      "dd": "2026-12-08",
+      "dt": "08:25",
+      "ad": "2026-12-08",
+      "at": "11:30",
+      "tz": "+08:00",
+      "term": "",
+      "bag": "",
+      "pnr": "",
+      "ord": "",
+      "dur": "4 小時 5 分",
+      "url": ""
+    },
+    {
+      "k": "回程",
+      "air": "長榮航空",
+      "no": "BR 68",
+      "from": "BKK 曼谷素萬那普機場",
+      "to": "TPE 台北桃園國際機場",
+      "dd": "2026-12-18",
+      "dt": "17:15",
+      "ad": "2026-12-18",
+      "at": "21:50",
+      "tz": "+07:00",
+      "term": "",
+      "bag": "",
+      "pnr": "",
+      "ord": "",
+      "dur": "3 小時 35 分",
+      "url": ""
+    }
+  ],
+  "rev": 3,
+  "v": 1
+}
